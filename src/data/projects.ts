@@ -17,12 +17,12 @@ export interface Project {
 /** Shown on /projects in this order. */
 export const projects: Project[] = [
     {
-        name: 'Tastaturtester',
+        name: 'GearCheck',
         url: 'https://tastaturtester.netlify.app/',
         image: tastaturtester,
         description: {
-            nb: 'Et gratis verktøy for å teste tastaturet i nettleseren. Trykk på hver tast og se hvilke som virker, avslør prell i defekte brytere og sjekk rollover, med layouter fra 100 % til 60 % og nordiske språk.',
-            en: 'A free in-browser keyboard tester. Press every key to see which ones work, catch chatter from faulty switches and check rollover, with layouts from full-size to 60% and Nordic languages.',
+            nb: 'Gratis utstyrstester for gamere på fem språk: tastatur, mus med CPS-test og spillet «Unngå ballene», kontroller og skjerm med døde piksler i fullskjerm. Last ned testrapport som PDF eller som bilde til Finn-annonsen, med sjekklister for kjøp av brukt utstyr og råd om reklamasjon.',
+            en: 'Free gear tests for gamers in five languages: keyboard, mouse with a CPS test and the "Dodge the balls" game, controller, and monitor with full-screen dead pixel checks. Download a test report as a PDF or as an image for a second-hand listing, plus checklists for buying used gear and advice on complaints.',
         },
     },
     {
