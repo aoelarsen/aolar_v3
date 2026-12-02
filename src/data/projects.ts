@@ -17,8 +17,8 @@ export interface Project {
 /** Shown on /projects in this order. */
 export const projects: Project[] = [
     {
-        name: 'GearCheck',
-        url: 'https://tastaturtester.netlify.app/',
+        name: 'Tastaturtester',
+        url: 'https://tastaturtester.no/',
         image: tastaturtester,
         description: {
             nb: 'Gratis utstyrstester for gamere på fem språk: tastatur, mus med CPS-test og spillet «Unngå ballene», kontroller og skjerm med døde piksler i fullskjerm. Last ned testrapport som PDF eller som bilde til Finn-annonsen, med sjekklister for kjøp av brukt utstyr og råd om reklamasjon.',
