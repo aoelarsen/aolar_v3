@@ -39,8 +39,8 @@ export const projects: Project[] = [
         url: 'https://baglerlarsen.no/',
         image: baglerlarsen,
         description: {
-            nb: 'Nettstedet til musiker, forfatter og maler Birger D. Larsen. Her samles sangene, skriveriene, maleriene og tegningene hans, fra Sandefjord og Frigiliana.',
-            en: 'The home of musician, writer and painter Birger D. Larsen, collecting his songs, writing, paintings and drawings from Sandefjord and Frigiliana.',
+            nb: 'Nettstedet til musiker, forfatter og maler Birger Dyve Larsen. Her samles sangene, skriveriene, maleriene og tegningene hans, fra Sandefjord og Frigiliana.',
+            en: 'The home of musician, writer and painter Birger Dyve Larsen, collecting his songs, writing, paintings and drawings from Sandefjord and Frigiliana.',
         },
     },
     {
