@@ -1,2 +1,17 @@
 User-agent: *
 Allow: /
+
+# AI crawlers that collect training data. AI search (ChatGPT search, Perplexity, Claude search) may still visit.
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: CCBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bytespider
+User-agent: meta-externalagent
+User-agent: cohere-training-data-crawler
+User-agent: Diffbot
+User-agent: CogBot
+User-agent: Amazonbot
+Disallow: /

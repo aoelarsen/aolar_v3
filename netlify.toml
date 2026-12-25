@@ -1,0 +1,29 @@
+# Security headers for the static pages; src/middleware.ts sets the same on /radgiver (the other AOLar sites set them in their middleware)
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "SAMEORIGIN"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), interest-cohort=()"
+
+# Rate limits per visitor IP (Netlify answers 429 above them). Only the first matching rule counts a request,
+# so the sign-in rule comes first. The free plan allows two rules. Tested on a draft deploy in Dec 2026: both rules
+# also cover the server-rendered pages under /radgiver.
+[[redirects]]
+  from = "/radgiver/logg-inn"
+  to = "/radgiver/logg-inn"
+  status = 200
+  [redirects.rate_limit]
+    window_limit = 10
+    window_size = 60
+    aggregate_by = ["ip", "domain"]
+
+[[redirects]]
+  from = "/*"
+  to = "/:splat"
+  status = 200
+  [redirects.rate_limit]
+    window_limit = 300
+    window_size = 60
+    aggregate_by = ["ip", "domain"]
